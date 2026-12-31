@@ -7,15 +7,15 @@
 
 ## 1. 结论
 
-⚠️ 存在异常，详见 `FINAL-VERIFICATION.json` 与 `UPLOAD-CHECK.txt`。
+✅ 全部通过：上游分支均为目标分支祖先（镜像文档/报告提交为快进追加），Release 资产已逐个下载并通过 SHA256 校验。
 
 
 ## 2. Git 引用与历史
 
 - 上游 master：`c137185218e7fad4928593a5f5f0bfadf2ff36b5`
 - 目标 master（含镜像文档提交）：`52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c`
-- 上游历史为目标祖先：**否**（镜像文档提交为快进追加）
-- 分支/标签问题数：**1**（分支按祖先关系校验，标签按不可变 SHA 校验）
+- 上游历史为目标祖先：**是**（镜像文档/报告提交为快进追加）
+- 分支/标签问题数：**0**（分支按祖先关系校验，标签按不可变 SHA 校验）
 - 无 tag、无 PR 引用、无子模块；完整远端引用见 `attachment-fetch-report.json`。
 
 ## 3. 元数据与附件
@@ -66,3 +66,5 @@ cd release-assets && sha256sum -c STNetListen-SHA256SUMS.txt
 ```
 
 说明：第二版 bundle/元数据包、综合校验和与最终全量下载验收日志 `UPLOAD-CHECK.txt` 为后续追加资产；历史版本资产全部保留，未做删除或强制覆盖源码引用。
+
+> 勘误（2026-12-31 19:56 UTC）：早期自动校验曾因未指定 Git 工作目录，把 `merge-base` 的“不在仓库内”错误误记为祖先关系不成立；已用远端 SHA 在镜像工作树复核，结论为通过。详见 JSON 的 `correction_note`。

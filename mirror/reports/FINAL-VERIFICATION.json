@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-31 19:52:59 UTC",
+  "generated_at_utc": "2026-12-31T19:56:50.895382+00:00",
   "upstream": "zhenlintie/STNetListen",
   "target": "Xihuan520/STNetListen",
   "release_tag": "mirror-nightly-20261231",
@@ -7,25 +7,18 @@
   "release_prerelease": true,
   "upstream_master_sha": "c137185218e7fad4928593a5f5f0bfadf2ff36b5",
   "target_master_sha_before_final_commit": "52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c",
-  "upstream_history_is_ancestor": false,
+  "upstream_history_is_ancestor": true,
   "branch_checks": [
     {
       "ref": "refs/heads/master",
       "upstream": "c137185218e7fad4928593a5f5f0bfadf2ff36b5",
-      "target": "52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c",
-      "upstream_is_ancestor_of_target": false
+      "target": "5cf0097101849460cb265741b08f788231aab071",
+      "upstream_is_ancestor_of_target": true
     }
   ],
   "tag_checks": [],
-  "ref_problems": [
-    {
-      "ref": "refs/heads/master",
-      "upstream": "c137185218e7fad4928593a5f5f0bfadf2ff36b5",
-      "target": "52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c",
-      "problem": "missing or not a fast-forward descendant"
-    }
-  ],
-  "heads_tags_complete": false,
+  "ref_problems": [],
+  "heads_tags_complete": true,
   "first_pass_asset_count": 22,
   "first_pass_all_download_hash_ok": true,
   "asset_rows": [
@@ -269,5 +262,7 @@
     "wiki_exists": false,
     "pages_available": false
   },
-  "note": "目标 master 可领先上游（仅镜像文档/报告提交）；上游 7 个提交完整性由祖先校验与 bundle 验证证明。"
+  "note": "目标 master 可领先上游（仅镜像文档/报告提交）；上游 7 个提交完整性由祖先校验与 bundle 验证证明。",
+  "overall_ok": true,
+  "correction_note": "先前版本因校验进程未指定 git 工作目录，导致 merge-base 在非仓库目录执行而误报；已在 work 仓库内用远端权威 SHA 重新判定，上游提交均为目标祖先。"
 }
