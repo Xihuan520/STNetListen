@@ -43,6 +43,8 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - 若某历史附件因上游删除或网络不可达无法取得，会在对应 Release 说明、`failures.jsonl` 与校验清单中如实记录。
 
 <!-- MANUAL-APPEND-START -->
+- 最终验收（含逐资产哈希、祖先校验、外链取证）：`mirror/reports/FINAL-VERIFICATION.md` 与 `.json`；离线 Release 另附 `UPLOAD-CHECK.txt`。
+
 ## 专项附件核对（2026-12-31）
 
 - 上游 Release/Issue/PR/Tag/子模块/Wiki 均为 0 或不存在；唯一仓库内二进制 `screenshot.PNG` 已归档。
