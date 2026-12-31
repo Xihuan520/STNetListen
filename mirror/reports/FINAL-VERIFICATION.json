@@ -1,21 +1,32 @@
 {
-  "generated_at_utc": "2026-12-31 19:51:59 UTC",
+  "generated_at_utc": "2026-12-31 19:52:59 UTC",
   "upstream": "zhenlintie/STNetListen",
   "target": "Xihuan520/STNetListen",
   "release_tag": "mirror-nightly-20261231",
   "release_url": "https://github.com/Xihuan520/STNetListen/releases/tag/mirror-nightly-20261231",
   "release_prerelease": true,
   "upstream_master_sha": "c137185218e7fad4928593a5f5f0bfadf2ff36b5",
-  "target_master_sha_before_final_commit": "e0375a9ab442df8db95c9a4cdf6289467be502f5",
+  "target_master_sha_before_final_commit": "52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c",
   "upstream_history_is_ancestor": false,
-  "missing_or_changed_heads_tags": [
+  "branch_checks": [
     {
       "ref": "refs/heads/master",
       "upstream": "c137185218e7fad4928593a5f5f0bfadf2ff36b5",
-      "target": "e0375a9ab442df8db95c9a4cdf6289467be502f5"
+      "target": "52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c",
+      "upstream_is_ancestor_of_target": false
     }
   ],
-  "first_pass_asset_count": 18,
+  "tag_checks": [],
+  "ref_problems": [
+    {
+      "ref": "refs/heads/master",
+      "upstream": "c137185218e7fad4928593a5f5f0bfadf2ff36b5",
+      "target": "52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c",
+      "problem": "missing or not a fast-forward descendant"
+    }
+  ],
+  "heads_tags_complete": false,
+  "first_pass_asset_count": 22,
   "first_pass_all_download_hash_ok": true,
   "asset_rows": [
     {
@@ -40,30 +51,40 @@
     },
     {
       "name": "STNetListen-FINAL-VERIFICATION.json",
-      "remote_size": 6878,
-      "downloaded_size": 6878,
-      "sha256_downloaded": "b1bea58181c14f268b98a5342d9c8875638ed0a88d3fcb28e59db8ad71b29c67",
-      "sha256_local": "b1bea58181c14f268b98a5342d9c8875638ed0a88d3fcb28e59db8ad71b29c67",
+      "remote_size": 8302,
+      "downloaded_size": 8302,
+      "sha256_downloaded": "3cb66d4ac454a4c6233ebf88b9b6f790f6e3cb088225ea9120bb91dcdd528084",
+      "sha256_local": "3cb66d4ac454a4c6233ebf88b9b6f790f6e3cb088225ea9120bb91dcdd528084",
       "size_match": true,
       "hash_match": true,
       "download_count": null
     },
     {
       "name": "STNetListen-FINAL-VERIFICATION.md",
-      "remote_size": 3557,
-      "downloaded_size": 3557,
-      "sha256_downloaded": "124872a4aae12f80efa2ba5aacbbf7371697964b897824eefc6ff6b2d28f6207",
-      "sha256_local": "124872a4aae12f80efa2ba5aacbbf7371697964b897824eefc6ff6b2d28f6207",
+      "remote_size": 4030,
+      "downloaded_size": 4030,
+      "sha256_downloaded": "90aba149884d0dbb7c7cc4957313956ebbb72a2f4340b21bf7a3e30c59232458",
+      "sha256_local": "90aba149884d0dbb7c7cc4957313956ebbb72a2f4340b21bf7a3e30c59232458",
+      "size_match": true,
+      "hash_match": true,
+      "download_count": null
+    },
+    {
+      "name": "STNetListen-SHA256SUMS-20261231-194954-v2.txt",
+      "remote_size": 1547,
+      "downloaded_size": 1547,
+      "sha256_downloaded": "84684add3f2294ebdfa865962f82761b1aac7fbbbaa96c1f5ae3c2c4bd515399",
+      "sha256_local": "84684add3f2294ebdfa865962f82761b1aac7fbbbaa96c1f5ae3c2c4bd515399",
       "size_match": true,
       "hash_match": true,
       "download_count": null
     },
     {
       "name": "STNetListen-SHA256SUMS.txt",
-      "remote_size": 1547,
-      "downloaded_size": 1547,
-      "sha256_downloaded": "84684add3f2294ebdfa865962f82761b1aac7fbbbaa96c1f5ae3c2c4bd515399",
-      "sha256_local": "84684add3f2294ebdfa865962f82761b1aac7fbbbaa96c1f5ae3c2c4bd515399",
+      "remote_size": 2071,
+      "downloaded_size": 2071,
+      "sha256_downloaded": "18bea343c8307a6337cb13993a41d8b701b5c4d7c8b1409bb592c02061b41e2f",
+      "sha256_local": "18bea343c8307a6337cb13993a41d8b701b5c4d7c8b1409bb592c02061b41e2f",
       "size_match": true,
       "hash_match": true,
       "download_count": null
@@ -84,6 +105,16 @@
       "downloaded_size": 63358,
       "sha256_downloaded": "22e7c4f15c4abf25f593418bd4d659de7f03b68949e6ef75a013a2f442ba4f13",
       "sha256_local": "22e7c4f15c4abf25f593418bd4d659de7f03b68949e6ef75a013a2f442ba4f13",
+      "size_match": true,
+      "hash_match": true,
+      "download_count": null
+    },
+    {
+      "name": "STNetListen-all-refs-20261231-195159.bundle",
+      "remote_size": 64766,
+      "downloaded_size": 64766,
+      "sha256_downloaded": "8d09cb7de628fc2cb305f0a9506da15c132f09ef6227468bb12d1bd1296674af",
+      "sha256_local": "8d09cb7de628fc2cb305f0a9506da15c132f09ef6227468bb12d1bd1296674af",
       "size_match": true,
       "hash_match": true,
       "download_count": null
@@ -149,6 +180,16 @@
       "download_count": null
     },
     {
+      "name": "STNetListen-mirror-metadata-20261231-195159.tar.gz",
+      "remote_size": 46763,
+      "downloaded_size": 46763,
+      "sha256_downloaded": "256d6cf8295b04311c8e98a503cb255ceae2c06b3f733f1cd046b7491d6cb858",
+      "sha256_local": "256d6cf8295b04311c8e98a503cb255ceae2c06b3f733f1cd046b7491d6cb858",
+      "size_match": true,
+      "hash_match": true,
+      "download_count": null
+    },
+    {
       "name": "STNetListen-screenshot.PNG",
       "remote_size": 13306,
       "downloaded_size": 13306,
@@ -179,11 +220,21 @@
       "download_count": null
     },
     {
-      "name": "UPLOAD-CHECK.txt",
+      "name": "UPLOAD-CHECK-20261231-194954-v2.txt",
       "remote_size": 1146,
       "downloaded_size": 1146,
       "sha256_downloaded": "f5b85e6f7eb3dd8af21ca2727bfe4f389fa2e68c0c51839371ad653280de5991",
       "sha256_local": "f5b85e6f7eb3dd8af21ca2727bfe4f389fa2e68c0c51839371ad653280de5991",
+      "size_match": true,
+      "hash_match": true,
+      "download_count": null
+    },
+    {
+      "name": "UPLOAD-CHECK.txt",
+      "remote_size": 1360,
+      "downloaded_size": 1360,
+      "sha256_downloaded": "350fec32831131f080bb3c367d8a0c75b619c00092e7643937673de59e67f2f5",
+      "sha256_local": "350fec32831131f080bb3c367d8a0c75b619c00092e7643937673de59e67f2f5",
       "size_match": true,
       "hash_match": true,
       "download_count": null
