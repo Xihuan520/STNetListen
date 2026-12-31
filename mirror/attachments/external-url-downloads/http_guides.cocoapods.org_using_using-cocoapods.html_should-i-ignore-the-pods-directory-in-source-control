@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<title>CocoaPods Guides - Using CocoaPods</title>
+<link rel="shortcut icon" href="https://cocoapods.org/favicons/favicon.ico" type="image/x-icon">
+<link rel="apple-touch-icon" href="https://cocoapods.org/favicons/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="57x57" href="https://cocoapods.org/favicons/apple-touch-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="https://cocoapods.org/favicons/apple-touch-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="https://cocoapods.org/favicons/apple-touch-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="https://cocoapods.org/favicons/apple-touch-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="https://cocoapods.org/favicons/apple-touch-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="https://cocoapods.org/favicons/apple-touch-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="https://cocoapods.org/favicons/apple-touch-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="https://cocoapods.org/favicons/apple-touch-icon-152x152.png">
+<meta charset="utf-8">
+<meta content="cocoapods objective-c objc swift package manager libraries documentation search pods podspec podfile cocoa apple ios library" name="keywords">
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="The Dependency Manager for iOS &amp; Mac projects" name="description">
+<meta content="CocoaPods Dev Team" name="author">
+<meta content="summary" name="twitter:card">
+<meta content="@CocoaPods" name="twitter:site">
+<meta content="@CocoaPods" name="twitter:creator">
+<meta content="CocoaPods.org" name="twitter:title">
+<meta content="The Dependency Manager for iOS &amp; Mac projects." name="twitter:description">
+<meta content="https://www.cocoapods.org/" name="twitter:url">
+<link href="../stylesheets/app.css" rel="stylesheet">
+<script src="../javascripts/application.js"></script><meta content="CocoaPods Guides" name="twitter:title">
+<meta content="The official documentation site for the CocoaPods dependency manager." name="twitter:description">
+<meta content="CocoaPods Guides" property="og:site_name">
+<meta content="CocoaPods Guides" property="og:title">
+<meta content="https://guides.cocoapods.org" property="og:url">
+</head>
+<body>
+<nav class="navbar navbar-static-top" role="navigation"><section class="container"><div class="navbar-header">
+<button class="navbar-toggle" data-target=".navbar-header-collapse" data-toggle="collapse" type="button"><span class="sr-only">Toggle navigation</span><span class="glyphicon glyphicon-plus"></span></button><a class="navbar-brand" href="https://cocoapods.org"></a>
+</div>
+<div class="collapse navbar-collapse navbar-header-collapse"><ul class="nav navbar-nav navbar-right">
+<li><a href="https://cocoapods.org/about">About</a></li>
+<li class="active"><a href="https://guides.cocoapods.org">Guides</a></li>
+<li><a href="https://blog.cocoapods.org">Blog</a></li>
+</ul></div></section></nav><section class="container"><div class="row"><header class="header content col-md-10 col-md-offset-1 col-lg-10 col-lg-offset-1"><h1>Using CocoaPods</h1></header></div></section><div class="guide" id="content-wrapper"><section class="container"><div class="row"><article class="content col-md-10 col-md-offset-1 col-lg-10 col-lg-offset-1"><h2 id="adding-pods-to-an-xcode-project">
+<a class="header-link" href="#adding-pods-to-an-xcode-project">&lt;</a>Adding Pods to an Xcode project</h2>
+
+<h4 id="before-you-begin">Before you begin</h4>
+
+<ol>
+<li>Check the <a href="https://github.com/CocoaPods/Specs">Specs</a> repository or <a href="https://cocoapods.org">cocoapods.org</a> to make sure the libraries you would like to use are available.</li>
+<li>
+<a href="getting-started.html#toc_3">Install CocoaPods</a> on your computer.</li>
+</ol>
+
+<h3 id="installation">
+<a class="header-link" href="#installation">&lt;</a>Installation</h3>
+
+<ul>
+<li>Create a <a href="the-podfile.html">Podfile</a>, and add your dependencies:</li>
+</ul>
+<div class="highlight">    
+    </div>
+    
+
+    <div class="code-break">
+    <section class="container">
+    <div class="row">
+    <article class="content col-md-11 col-md-offset-1"><pre class="highlight ruby"><code><span class="n">target</span> <span class="s1">'MyApp'</span> <span class="k">do</span>
+  <span class="n">pod</span> <span class="s1">'AFNetworking'</span><span class="p">,</span> <span class="s1">'~&gt; 3.0'</span>
+  <span class="n">pod</span> <span class="s1">'FBSDKCoreKit'</span><span class="p">,</span> <span class="s1">'~&gt; 4.9'</span>
+<span class="k">end</span>
+</code></pre>    </article>
+    </div>
+    </section>
+    </div>
+
+    <section class="container ">
+    <div class="row">
+    <article class="content col-md-10 col-md-offset-1">
+</article>
+</div>
+<ul>
+<li>Run <code>$ pod install</code> in your project directory.</li>
+<li>Open <code>App.xcworkspace</code> and build.</li>
+</ul>
+
+<h3 id="creating-a-new-xcode-project-with-cocoapods">
+<a class="header-link" href="#creating-a-new-xcode-project-with-cocoapods">&lt;</a>Creating a new Xcode project with CocoaPods</h3>
+
+<p>To create a new project with CocoaPods, follow these simple steps:</p>
+
+<ul>
+<li>Create a new project in Xcode as you would normally.</li>
+<li>Open a terminal window, and <code>$ cd</code> into your project directory.</li>
+<li>Create a Podfile. This can be done by running <code>$ pod init</code>.</li>
+<li>Open your Podfile. The first line should specify the platform and version supported.</li>
+</ul>
+<div class="highlight">    
+    </div>
+    </section>
+
+    <div class="code-break">
+    <section class="container">
+    <div class="row">
+    <article class="content col-md-11 col-md-offset-1"><pre class="highlight ruby"><code><span class="n">platform</span> <span class="ss">:ios</span><span class="p">,</span> <span class="s1">'9.0'</span>
+</code></pre>    </article>
+    </div>
+    </section>
+    </div>
+
+    <section class="container ">
+    <div class="row">
+    <article class="content col-md-10 col-md-offset-1">
+</article>
+</div>
+<ul>
+<li>In order to use CocoaPods you need to define the Xcode target to link them to. So for example if you are writing an iOS app, it would be the name of your app. Create a target section by writing <code>target '$TARGET_NAME' do</code> and an <code>end</code> a few lines after.</li>
+<li>Add a CocoaPod by specifying <code>pod '$PODNAME'</code> on a single line inside your target block.</li>
+</ul>
+<div class="highlight">    
+    </div>
+    </section>
+
+    <div class="code-break">
+    <section class="container">
+    <div class="row">
+    <article class="content col-md-11 col-md-offset-1"><pre class="highlight ruby"><code><span class="n">target</span> <span class="s1">'MyApp'</span> <span class="k">do</span>
+  <span class="n">pod</span> <span class="s1">'ObjectiveSugar'</span>
+<span class="k">end</span>
+</code></pre>    </article>
+    </div>
+    </section>
+    </div>
+
+    <section class="container ">
+    <div class="row">
+    <article class="content col-md-10 col-md-offset-1">
+</article>
+</div>
+<ul>
+<li>Save your Podfile.</li>
+<li>Run <code>$ pod install</code>
+</li>
+<li>Open the <code>MyApp.xcworkspace</code> that was created. This should be the file you use everyday to create your app.</li>
+</ul>
+
+<h3 id="integration-with-an-existing-workspace">
+<a class="header-link" href="#integration-with-an-existing-workspace">&lt;</a>Integration with an existing workspace</h3>
+
+<p>Integrating CocoaPods with an existing workspace requires one extra line in your Podfile. Simply specify the <code>.xcworkspace</code> filename in outside your target blocks like so:</p>
+<div class="highlight">    
+    </div>
+    </section>
+
+    <div class="code-break">
+    <section class="container">
+    <div class="row">
+    <article class="content col-md-11 col-md-offset-1"><pre class="highlight ruby"><code><span class="n">workspace</span> <span class="s1">'MyWorkspace'</span>
+</code></pre>    </article>
+    </div>
+    </section>
+    </div>
+
+    <section class="container ">
+    <div class="row">
+    <article class="content col-md-10 col-md-offset-1">
+</article>
+</div>
+<h2 id="when-to-use-pod-install-vs-pod-update">
+<a class="header-link" href="#when-to-use-pod-install-vs-pod-update">&lt;</a>When to use <code>pod install</code> vs <code>pod update</code>?</h2>
+
+<p>Many people are confused about when to use <code>pod install</code> and when to use <code>pod update</code>. Especially, they often use <code>pod update</code> where they should instead use <code>pod install</code>.</p>
+
+<p>You can find a detailed explanation about when to use each and what are the intended usage of each command <a href="pod-install-vs-update.html">in this dedicated guide</a>.</p>
+
+<h2 id="should-i-check-the-pods-directory-into-source-control">
+<a class="header-link" href="#should-i-check-the-pods-directory-into-source-control">&lt;</a>Should I check the Pods directory into source control?</h2>
+
+<p>Whether or not you check in your <code>Pods</code> folder is up to you, as workflows vary from project to project. We recommend that you keep the Pods directory under source control, and don't add it to your <code>.gitignore</code>. But ultimately this decision is up to you:</p>
+
+<h3 id="benefits-of-checking-in-the-pods-directory">
+<a class="header-link" href="#benefits-of-checking-in-the-pods-directory">&lt;</a>Benefits of checking in the Pods directory</h3>
+
+<ul>
+<li>After cloning the repo, the project can immediately build and run, even without having CocoaPods installed on the machine. There is no need to run <code>pod install</code>, and no Internet connection is necessary.</li>
+<li>The Pod artifacts (code/libraries) are always available, even if the source of a Pod (e.g. GitHub) were to go down.</li>
+<li>The Pod artifacts are guaranteed to be identical to those in the original installation after cloning the repo.</li>
+</ul>
+
+<h3 id="benefits-of-ignoring-the-pods-directory">
+<a class="header-link" href="#benefits-of-ignoring-the-pods-directory">&lt;</a>Benefits of ignoring the Pods directory</h3>
+
+<ul>
+<li>The source control repo will be smaller and take up less space.</li>
+<li>As long as the sources (e.g. GitHub) for all Pods are available, CocoaPods is generally able to recreate the same installation. (Technically there is no guarantee that running <code>pod install</code> will fetch and recreate identical artifacts when not using a commit SHA in the Podfile. This is especially true when using zip files in the Podfile.)</li>
+<li>There won't be any conflicts to deal with when performing source control operations, such as merging branches with different Pod versions.</li>
+</ul>
+
+<p>Whether or not you check in the <code>Pods</code> directory, the <code>Podfile</code> and <code>Podfile.lock</code> should always be kept under version control.</p>
+
+<h2 id="what-is-podfilelock">
+<a class="header-link" href="#what-is-podfilelock">&lt;</a>What is <code>Podfile.lock</code>?</h2>
+
+<p>This file is generated after the first run of <code>pod install</code>, and tracks the version of each Pod that was installed. For example, imagine the following dependency specified in the Podfile:</p>
+<div class="highlight">    
+    </div>
+    </section>
+
+    <div class="code-break">
+    <section class="container">
+    <div class="row">
+    <article class="content col-md-11 col-md-offset-1"><pre class="highlight ruby"><code><span class="n">pod</span> <span class="s1">'RestKit'</span>
+</code></pre>    </article>
+    </div>
+    </section>
+    </div>
+
+    <section class="container ">
+    <div class="row">
+    <article class="content col-md-10 col-md-offset-1">
+</article>
+</div>
+<p>Running <code>pod install</code> will install the current version of RestKit, causing a <code>Podfile.lock</code> to be generated that indicates the exact version installed (e.g. <code>RestKit 0.10.3</code>). Thanks to the <code>Podfile.lock</code>, running <code>pod install</code> on this hypothetical project at a later point in time on a different machine will still install RestKit 0.10.3 even if a newer version is available. CocoaPods will honour the Pod version in <code>Podfile.lock</code> unless the dependency is updated in the Podfile or <code>pod update</code> is called (which will cause a new <code>Podfile.lock</code> to be generated). In this way CocoaPods avoids headaches caused by unexpected changes to dependencies.</p>
+
+<p>There's a great video from Google about how this works: <a href="https://www.youtube.com/watch?v=H-zK1mEwTe0">"CocoaPods and Lockfiles (Route 85)"</a>.</p>
+
+<h2 id="what-is-happening-behind-the-scenes">
+<a class="header-link" href="#what-is-happening-behind-the-scenes">&lt;</a>What is happening behind the scenes?</h2>
+
+<p>In Xcode, with references directly from the <a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/installer/user_project_integrator.rb#L61-L65">ruby source</a>, it:</p>
+
+<ol>
+<li>Creates or updates a <a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/installer/user_project_integrator.rb#L82">workspace</a>.</li>
+<li>
+<a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/installer/user_project_integrator.rb#L88-L94">Adds your project to the workspace</a> if needed.</li>
+<li>Adds the <a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/installer/xcode/pods_project_generator/target_installer.rb#L54-L71">CocoaPods static library project to the workspace</a> if needed.</li>
+<li>Adds libPods.a to: <a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/installer.rb#L385-L393">targets =&gt; build phases =&gt; link with libraries</a>.</li>
+<li>Adds the CocoaPods <a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/installer/user_project_integrator/target_integrator.rb#L112">Xcode configuration file</a> to your app’s project.</li>
+<li>Changes your app's <a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/generator/xcconfig/aggregate_xcconfig.rb#L46-L73">target configurations</a> to be based on CocoaPods's.</li>
+<li>Adds a build phase to <a href="https://github.com/CocoaPods/CocoaPods/blob/master/lib/cocoapods/installer/user_project_integrator/target_integrator.rb#L145">copy resources from any pods</a> you installed to your app bundle. i.e. a ‘Script build phase’ after all other build phases with the following:
+
+<ul>
+<li>Shell: <code>/bin/sh</code>
+</li>
+<li>Script: <code>${SRCROOT}/Pods/PodsResources.sh</code>
+</li>
+</ul>
+</li>
+</ol>
+
+<!-- (Expand the ‘To add a new build configuration…’ section of the linked page for a howto.) -->
+
+<p>Note that steps 3 onwards are skipped if the CocoaPods static library is already in your project. This is largely based on Jonah Williams' work on <a href="http://blog.carbonfive.com/2011/04/04/using-open-source-static-libraries-in-xcode-4">Static Libraries</a>.</p>
+
+<h2 id="pods-and-submodules">
+<a class="header-link" href="#pods-and-submodules">&lt;</a>Pods and Submodules</h2>
+
+<p>CocoaPods and git submodules attempt to solve very similar problems. Both strive to simplify the process of including 3rd party code in your project. Submodules link to a specific commit of that project, while a CocoaPod is tied to a versioned developer release.</p>
+
+<h3 id="switching-from-submodules-to-cocoapods">
+<a class="header-link" href="#switching-from-submodules-to-cocoapods">&lt;</a>Switching from submodules to CocoaPods</h3>
+
+<p>Before you decide to make the full switch to CocoaPods, make sure that the libraries you are currently using are all available. It is also a good idea to record the versions of the libraries you are currently using, so that you can setup CocoaPods to use the same ones. It's also a good idea to do this incrementally, going dependency by dependency instead of one big move.</p>
+
+<ol>
+<li>Install CocoaPods, if you have not done so already</li>
+<li>Create your <a href="the-podfile.html">Podfile</a>
+</li>
+<li><a href="http://davidwalsh.name/git-remove-submodule">Remove the submodule reference</a></li>
+<li>Add a reference to the removed library in your Podfile</li>
+<li>Run <code>pod install</code>
+</li>
+</ol>
+</section></article></div></section></div>
+<div class="info-row"><section class="container"><div class="row"><article class="content col-md-10 col-md-offset-1 col-lg-10 col-lg-offset-1"><a data-container="body" data-content="CocoaPods is an open source project. Help us improve these guides by sending a pull request. ❤" data-original-title="" data-placement="top" data-toggle="popover" data-trigger="hover" href="https://github.com/CocoaPods/guides.cocoapods.org/blob/master/source/using/using-cocoapods.html.md" id="pull-request" title=""></a><ul class="breadcrumb">
+<li>
+<a href="../index.html">Home</a><span class="divider"></span>
+</li>
+<li>
+<a href="index.html">Using CocoaPods</a><span class="divider"></span>
+</li>
+<li class="active">Using CocoaPods</li>
+</ul></article></div></section></div>
+<section class="site_navigation container"><div class="row">
+<div class="col-lg-3 col-sm-3 col-xs-6 footer-index">
+<h3><a href="index.html">Using CocoaPods</a></h3>
+<ul>
+<li><a href="getting-started.html">Getting Started</a></li>
+<li><a href="using-cocoapods.html">Using CocoaPods</a></li>
+<li><a href="pod-install-vs-update.html">pod install vs. pod update</a></li>
+<li><a href="the-podfile.html">The Podfile</a></li>
+<li><a href="troubleshooting.html">Troubleshooting</a></li>
+<li><a href="faq.html">F.A.Q</a></li>
+<li><a href="test-specs.html">Testing with CocoaPods</a></li>
+<li><a href="a-gemfile.html">Using a Gemfile</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-sm-3 col-xs-6 footer-index">
+<h3><a href="../making/index.html">Build with CocoaPods</a></h3>
+<ul>
+<li><a href="../making/making-a-cocoapod.html">Making a CocoaPod</a></li>
+<li><a href="../making/using-pod-lib-create.html">Using Pod Lib Create</a></li>
+<li><a href="../making/getting-setup-with-trunk.html">Getting setup with Trunk</a></li>
+<li><a href="../making/development-cocoapods.html">Development Pods</a></li>
+<li><a href="../making/private-cocoapods.html">Private Pods</a></li>
+<li><a href="../making/specs-and-specs-repo.html">Specs and the Specs Repo</a></li>
+</ul>
+</div>
+<div class="clearfix visible-xs"></div>
+<div class="col-lg-3 col-sm-3 col-xs-6 footer-index">
+<h3><a href="../plugins/index.html">Plugins</a></h3>
+<ul>
+<li><a href="../plugins/setting-up-plugins.html">How to use CocoaPods plugins</a></li>
+<li><a href="../plugins/environment-vars.html">Keeping Secrets</a></li>
+<li><a href="../plugins/optimising-ci-times.html">Optimise CI</a></li>
+<li><a href="../plugins/pre-compiling-dependencies.html">Pre-compiling dependencies</a></li>
+<li><a href="../plugins/using-pods-for-closed-source-libs.html">Packaging Closed Source SDKs</a></li>
+</ul>
+</div>
+<div class="col-lg-3 col-sm-3 col-xs-6 footer-index">
+<h3><a href="../contributing/index.html">Contributing</a></h3>
+<ul>
+<li><a href="../contributing/contribute-to-cocoapods.html">How to Contribute</a></li>
+<li><a href="../contributing/components.html">Core Components</a></li>
+<li><a href="../contributing/dev-environment.html">Setting up for Development</a></li>
+<li><a href="../contributing/release-process.html">Release Process</a></li>
+<li><a href="../contributing/tickets-handling.html">Ticket handling</a></li>
+</ul>
+</div>
+<div class="clearfix visible-xs"></div>
+<div class="clearfix"></div>
+<div class="col-xs-12 footer-index">
+<h3> <a href="/reference.html">Reference</a>
+</h3>
+<ul>
+<li class="col-lg-3 col-sm-3 col-xs-6"><a href="/syntax/podfile.html">Podfile Syntax</a></li>
+<li class="col-lg-3 col-sm-3 col-xs-6"><a href="/syntax/podspec.html">Podspec Syntax</a></li>
+<li class="col-lg-3 col-sm-3 col-xs-6"><a href="/terminal/commands.html">Command-line Reference</a></li>
+</ul>
+</div>
+</div></section><footer class="page-footer"><section class="container"><div class="row"><article class="col-md-8 col-lg-8 col-sm-12 col-md-offset-2 col-lg-offset-2 col-xs-12"><h4>CocoaPods is a project from</h4>
+<p class="contributors"> <a href="https://twitter.com/dnkoutso">Dimitris Koutsogiorgas</a>, <a href="https://dani.builds.terrible.systems/">Danielle Lancashire</a>, <a href="https://github.com/amorde">Eric Amorde</a>, <a href="https://orta.io">Orta Therox</a>, <a href="https://github.com/paulb777">Paul Beusterien</a>, <a href="https://segiddins.me">Samuel Giddins</a>, and <a href="https://cocoapods.org/about#team">The CocoaPods Dev Team</a> with contributions from <a href="https://github.com/CocoaPods/Specs/graphs/contributors">many, many others</a>.</p>
+<h4>Lovingly sponsored by</h4>
+<p class="sponsors"><a href="http://artsy.net">Artsy</a>, <a href="http://www.usebutton.com">Button</a>, <a href="http://www.capitalone.io">Capital One</a>, <a href="https://circleci.com">CircleCI</a>, <a href="http://discontinuity.eu">Discontinuity</a>,
+ <a href="https://www.emergetools.com">Emerge Tools</a>, <a href="http://www.fngtps.com">Fingertips</a>, <a href="https://developers.google.com">Google</a>, <a href="https://www.heroku.com">Heroku</a>, <a href="https://www.jsdelivr.com">jsDelivr</a>, <a href="https://realm.io">Realm</a>, <a href="https://pspdfkit.com/">PSPDFKit</a>, <a href="http://www.rubymotion.com">RubyMotion</a>, <a href="https://www.sauspiel.de">Sauspiel</a>, <a href="https://www.slack.com">Slack</a>, <a href="https://www.soundcloud.com">SoundCloud</a>, <a href="https://www.stripe.com">Stripe</a>, <a href="https://www.squareup.com">Square</a>, and  <a href="http://www.technologyastronauts.ch">Technology Astronauts</a>.</p></article></div></section></footer><footer class="footer-links"><section class="container"><div class="row"><article class="col-md-8 col-lg-8 col-sm-12 col-md-offset-2 col-lg-offset-2 col-xs-12"><a class="cocoapods-small-logo" href="https://cocoapods.org"></a><ul>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="https://guides.cocoapods.org/using/troubleshooting.html">Support</a></li>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="https://github.com/CocoaPods/CocoaPods">GitHub Repo</a></li>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="https://status.cocoapods.org">Web Properties Status</a></li>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="https://twitter.com/CocoaPods">@CocoaPods</a></li>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="http://groups.google.com/group/cocoapods">Mailing List</a></li>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="https://cocoapods.org/about"><span class="visible-lg-span">CocoaPods</span> Dev Team</a></li>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="https://guides.cocoapods.org/syntax/podfile.html">Podfile Doc<span class="hidden-lg-span">s</span><span class="visible-lg-span">umentation</span></a></li>
+<li class="col-md-3 col-sm-3 col-xs-6"><a href="https://cocoapods.org/legal">Legal / Conduct</a></li>
+</ul></article></div></section></footer>
+</body>
+<script>(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+ga('create', 'UA-29866548-4', 'cocoapods.org');
+ga('send', 'pageview');</script>
+</html>

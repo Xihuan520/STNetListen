@@ -1,0 +1,35 @@
+{
+  "generated_at_utc": "2026-12-31T19:45:41.583828+00:00",
+  "urls": [
+    {
+      "url": "http://guides.cocoapods.org/using/using-cocoapods.html#should-i-ignore-the-pods-directory-in-source-control",
+      "final_url": "https://guides.cocoapods.org/using/using-cocoapods.html",
+      "http_status": "200",
+      "downloaded_bytes": 23513,
+      "content_type": "text/html; charset=utf-8",
+      "sha256": "2fef0fdb3440b6b4f21e00f7c72f6182d9f1d8184e7c2115e1a606b9dc51e6f8",
+      "local_file": "mirror/attachments/external-url-downloads/http_guides.cocoapods.org_using_using-cocoapods.html_should-i-ignore-the-pods-directory-in-source-control",
+      "curl_stderr_tail": ""
+    },
+    {
+      "url": "http://www.apple.com/DTDs/PropertyList-1.0.dtd",
+      "final_url": "http://www.apple.com/DTDs/PropertyList-1.0.dtd",
+      "http_status": "200",
+      "downloaded_bytes": 1032,
+      "content_type": "text/plain; charset=utf-8",
+      "sha256": "ddb17d259447b422d85da3a545288adb696d499fd0080223cf8b3642e4630b2f",
+      "local_file": "mirror/attachments/external-url-downloads/http_www.apple.com_DTDs_PropertyList-1.0.dtd",
+      "curl_stderr_tail": ""
+    },
+    {
+      "url": "https://github.com/zhenlintie/STNetListen/raw/master/screenshot.PNG",
+      "final_url": "https://raw.githubusercontent.com/zhenlintie/STNetListen/master/screenshot.PNG",
+      "http_status": "200",
+      "downloaded_bytes": 13306,
+      "content_type": "image/png",
+      "sha256": "84dd01eee4ab7dbc744f7f3a465c5588c498e7eeb203b5728702188e16a80737",
+      "local_file": "mirror/attachments/external-url-downloads/https_github.com_zhenlintie_STNetListen_raw_master_screenshot.PNG",
+      "curl_stderr_tail": ""
+    }
+  ]
+}

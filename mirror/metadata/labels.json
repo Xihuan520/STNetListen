@@ -1,0 +1,79 @@
+[
+  {
+    "id": 222614216,
+    "node_id": "MDU6TGFiZWwyMjI2MTQyMTY=",
+    "url": "https://api.github.com/repos/zhenlintie/STNetListen/labels/bug",
+    "name": "bug",
+    "color": "fc2929",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 222614217,
+    "node_id": "MDU6TGFiZWwyMjI2MTQyMTc=",
+    "url": "https://api.github.com/repos/zhenlintie/STNetListen/labels/duplicate",
+    "name": "duplicate",
+    "color": "cccccc",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 222614218,
+    "node_id": "MDU6TGFiZWwyMjI2MTQyMTg=",
+    "url": "https://api.github.com/repos/zhenlintie/STNetListen/labels/enhancement",
+    "name": "enhancement",
+    "color": "84b6eb",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 222614219,
+    "node_id": "MDU6TGFiZWwyMjI2MTQyMTk=",
+    "url": "https://api.github.com/repos/zhenlintie/STNetListen/labels/help%20wanted",
+    "name": "help wanted",
+    "color": "159818",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 222614220,
+    "node_id": "MDU6TGFiZWwyMjI2MTQyMjA=",
+    "url": "https://api.github.com/repos/zhenlintie/STNetListen/labels/invalid",
+    "name": "invalid",
+    "color": "e6e6e6",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 222614221,
+    "node_id": "MDU6TGFiZWwyMjI2MTQyMjE=",
+    "url": "https://api.github.com/repos/zhenlintie/STNetListen/labels/question",
+    "name": "question",
+    "color": "cc317c",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  },
+  {
+    "id": 222614222,
+    "node_id": "MDU6TGFiZWwyMjI2MTQyMjI=",
+    "url": "https://api.github.com/repos/zhenlintie/STNetListen/labels/wontfix",
+    "name": "wontfix",
+    "color": "ffffff",
+    "default": true,
+    "description": null,
+    "archived_at": null,
+    "archived_by": null
+  }
+]
