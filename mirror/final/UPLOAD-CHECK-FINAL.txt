@@ -1,0 +1,44 @@
+STNetListen final verification (corrected v5)
+generated_utc=2026-12-31T19:58:25.629612+00:00
+release=https://github.com/Xihuan520/STNetListen/releases/tag/mirror-nightly-20261231
+final_git_head=0a3577ff9de7c61819884c70fe5813c9520c10c4
+latest_bundle=STNetListen-all-refs-20261231-195648.bundle
+ancestor_ok=True; problems=0
+bundle_verify_exit=0
+The bundle contains these 4 refs:
+0a3577ff9de7c61819884c70fe5813c9520c10c4 refs/heads/master
+0a3577ff9de7c61819884c70fe5813c9520c10c4 refs/remotes/target/master
+11155da6c607800ccf7b5dcd0fd2356d1c63cc3c refs/tags/mirror-nightly-20261231
+0a3577ff9de7c61819884c70fe5813c9520c10c4 HEAD
+The bundle records a complete history.
+
+sha256sum -c exit=0
+SHA256SUMS-20261231-194625.txt: OK
+STNetListen-FINAL-VERIFICATION.json: OK
+STNetListen-FINAL-VERIFICATION.md: OK
+STNetListen-SHA256SUMS-20261231-194954-v2.txt: OK
+STNetListen-SHA256SUMS-20261231-195159-v3.txt: OK
+STNetListen-SHA256SUMS-20261231-195259-v4.txt: OK
+STNetListen-all-refs-20261231-194625.bundle: OK
+STNetListen-all-refs-20261231-194954.bundle: OK
+STNetListen-all-refs-20261231-195159.bundle: OK
+STNetListen-all-refs-20261231-195259.bundle: OK
+STNetListen-all-refs-20261231-195648.bundle: OK
+STNetListen-attachment-fetch-report.json: OK
+STNetListen-attachment-report.md: OK
+STNetListen-commit-history.json: OK
+STNetListen-external-url-fetch.json: OK
+STNetListen-mirror-metadata-20261231-194625.tar.gz: OK
+STNetListen-mirror-metadata-20261231-194954.tar.gz: OK
+STNetListen-mirror-metadata-20261231-195159.tar.gz: OK
+STNetListen-mirror-metadata-20261231-195259.tar.gz: OK
+STNetListen-mirror-metadata-20261231-195648.tar.gz: OK
+STNetListen-screenshot.PNG: OK
+STNetListen-source-c137185.tar.gz: OK
+STNetListen-tracked-files-manifest.json: OK
+UPLOAD-CHECK-20261231-194954-v2.txt: OK
+UPLOAD-CHECK-20261231-195159-v3.txt: OK
+UPLOAD-CHECK-20261231-195508-final.txt: OK
+UPLOAD-CHECK.txt: OK
+archive-SHA256SUMS.txt: OK
+

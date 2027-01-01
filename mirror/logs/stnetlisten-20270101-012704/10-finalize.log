@@ -1,0 +1,9 @@
+{
+  "overall_ok": false,
+  "asset_count": 15,
+  "bundle_ok": true,
+  "ancestor_ok": true,
+  "missing": [],
+  "final_upload": "ok",
+  "release": "https://github.com/Xihuan520/STNetListen/releases/tag/mirror-nightly-20261231"
+}

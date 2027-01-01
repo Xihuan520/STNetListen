@@ -1,0 +1,37 @@
+uploaded SHA256SUMS-20261231-194625.txt
+uploaded STNetListen-FINAL-VERIFICATION.json
+uploaded STNetListen-FINAL-VERIFICATION.md
+uploaded STNetListen-SHA256SUMS-20261231-194954-v2.txt
+uploaded STNetListen-SHA256SUMS-20261231-195159-v3.txt
+uploaded STNetListen-SHA256SUMS-20261231-195259-v4.txt
+uploaded STNetListen-SHA256SUMS.txt
+uploaded STNetListen-all-refs-20261231-194625.bundle
+uploaded STNetListen-all-refs-20261231-194954.bundle
+uploaded STNetListen-all-refs-20261231-195159.bundle
+uploaded STNetListen-all-refs-20261231-195259.bundle
+uploaded STNetListen-all-refs-20261231-195648.bundle
+uploaded STNetListen-attachment-fetch-report.json
+uploaded STNetListen-attachment-report.md
+uploaded STNetListen-commit-history.json
+uploaded STNetListen-external-url-fetch.json
+uploaded STNetListen-mirror-metadata-20261231-194625.tar.gz
+uploaded STNetListen-mirror-metadata-20261231-194954.tar.gz
+uploaded STNetListen-mirror-metadata-20261231-195159.tar.gz
+uploaded STNetListen-mirror-metadata-20261231-195259.tar.gz
+uploaded STNetListen-mirror-metadata-20261231-195648.tar.gz
+uploaded STNetListen-screenshot.PNG
+uploaded STNetListen-source-c137185.tar.gz
+uploaded STNetListen-tracked-files-manifest.json
+uploaded UPLOAD-CHECK-20261231-194954-v2.txt
+uploaded UPLOAD-CHECK-20261231-195159-v3.txt
+uploaded UPLOAD-CHECK-20261231-195508-final.txt
+uploaded UPLOAD-CHECK.txt
+uploaded archive-SHA256SUMS.txt
+{
+  "ok": true,
+  "head": "0a3577ff9de7c61819884c70fe5813c9520c10c4",
+  "bundle": "STNetListen-all-refs-20261231-195648.bundle",
+  "meta": "STNetListen-mirror-metadata-20261231-195648.tar.gz",
+  "remote_assets": 31,
+  "sha_files": 28
+}

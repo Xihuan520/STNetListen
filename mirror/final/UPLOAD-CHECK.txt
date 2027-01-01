@@ -1,0 +1,35 @@
+STNetListen release full-asset verification
+generated_utc=2026-12-31 19:51:59 UTC
+release=mirror-nightly-20261231
+final_git_head=52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c
+bundle_verify:
+The bundle contains these 4 refs:
+52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c refs/heads/master
+52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c refs/remotes/target/master
+11155da6c607800ccf7b5dcd0fd2356d1c63cc3c refs/tags/mirror-nightly-20261231
+52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c HEAD
+The bundle records a complete history.
+
+sha256sum -c exit=0
+SHA256SUMS-20261231-194625.txt: OK
+STNetListen-FINAL-VERIFICATION.json: OK
+STNetListen-FINAL-VERIFICATION.md: OK
+STNetListen-SHA256SUMS-20261231-194954-v2.txt: OK
+STNetListen-all-refs-20261231-194625.bundle: OK
+STNetListen-all-refs-20261231-194954.bundle: OK
+STNetListen-all-refs-20261231-195159.bundle: OK
+STNetListen-attachment-fetch-report.json: OK
+STNetListen-attachment-report.md: OK
+STNetListen-commit-history.json: OK
+STNetListen-external-url-fetch.json: OK
+STNetListen-mirror-metadata-20261231-194625.tar.gz: OK
+STNetListen-mirror-metadata-20261231-194954.tar.gz: OK
+STNetListen-mirror-metadata-20261231-195159.tar.gz: OK
+STNetListen-screenshot.PNG: OK
+STNetListen-source-c137185.tar.gz: OK
+STNetListen-tracked-files-manifest.json: OK
+UPLOAD-CHECK-20261231-194954-v2.txt: OK
+UPLOAD-CHECK.txt: OK
+archive-SHA256SUMS.txt: OK
+
+

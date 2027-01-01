@@ -51,3 +51,11 @@ sha256sum -c SHA256SUMS.txt  # 校验离线归档（在归档目录）
 - 明细：`mirror/reports/STNetListen-attachment-report.md`、`mirror/attachments/attachment-fetch-report.json`、`mirror/attachments/tracked-files-manifest.json`。
 - 全部 19 个受版本控制文件的 SHA256/Git blob 哈希见上述文件清单。
 
+
+## 完整自动化过程归档（20270101-012704）
+
+- 专项脚本：
+- 全部运行日志：
+- 最终校验/Release 正文/上传日志：
+- 含 Git 元数据、工作目录与全部下载校验文件的完整快照、最新 bundle 和元数据包，
+  以带时间戳的资产追加在归档 Release 中；历史资产不删除。

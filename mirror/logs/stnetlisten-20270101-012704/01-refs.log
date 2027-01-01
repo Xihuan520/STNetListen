@@ -1,0 +1,13 @@
+[git] bare clone https://github.com/zhenlintie/STNetListen.git
+Cloning into bare repository '/home/user/stnetlisten-mirror-20270101/bare'...
+[git] creating public repo Xihuan520/STNetListen
+https://github.com/Xihuan520/STNetListen
+[git] push heads + tags
+To https://github.com/Xihuan520/STNetListen.git
+ * [new branch]      master -> master
+[git] work clone
+Cloning into '/home/user/stnetlisten-mirror-20270101/work'...
+From https://github.com/Xihuan520/STNetListen
+ * [new branch]      master     -> target/master
+Already on 'master'
+Your branch is up to date with 'origin/master'.

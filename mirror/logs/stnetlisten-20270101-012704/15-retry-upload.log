@@ -1,0 +1,59 @@
+[upload ok] SHA256SUMS-20261231-194625.txt (try 1)
+[upload ok] STNetListen-FINAL-VERIFICATION.json (try 1)
+[upload ok] STNetListen-FINAL-VERIFICATION.md (try 1)
+[upload ok] STNetListen-SHA256SUMS-20261231-194954-v2.txt (try 1)
+[upload ok] STNetListen-SHA256SUMS-20261231-195159-v3.txt (try 1)
+[upload ok] STNetListen-SHA256SUMS.txt (try 1)
+[upload ok] STNetListen-all-refs-20261231-194625.bundle (try 1)
+[upload ok] STNetListen-all-refs-20261231-194954.bundle (try 1)
+[upload ok] STNetListen-all-refs-20261231-195159.bundle (try 1)
+[upload ok] STNetListen-all-refs-20261231-195259.bundle (try 1)
+[upload ok] STNetListen-attachment-fetch-report.json (try 1)
+[upload ok] STNetListen-attachment-report.md (try 1)
+[upload ok] STNetListen-commit-history.json (try 1)
+[upload ok] STNetListen-external-url-fetch.json (try 1)
+[upload ok] STNetListen-mirror-metadata-20261231-194625.tar.gz (try 1)
+[upload ok] STNetListen-mirror-metadata-20261231-194954.tar.gz (try 1)
+[retry 1] STNetListen-mirror-metadata-20261231-195159.tar.gz: HTTP 500 (https://api.github.com/repos/Xihuan520/STNetListen/releases/assets/979926918); sleep 5s
+[upload ok] STNetListen-mirror-metadata-20261231-195159.tar.gz (try 2)
+[upload ok] STNetListen-mirror-metadata-20261231-195259.tar.gz (try 1)
+[upload ok] STNetListen-screenshot.PNG (try 1)
+[upload ok] STNetListen-source-c137185.tar.gz (try 1)
+[upload ok] STNetListen-tracked-files-manifest.json (try 1)
+[upload ok] UPLOAD-CHECK-20261231-194954-v2.txt (try 1)
+[upload ok] UPLOAD-CHECK-20261231-195159-v3.txt (try 1)
+[upload ok] UPLOAD-CHECK.txt (try 1)
+[upload ok] archive-SHA256SUMS.txt (try 1)
+SHA256SUMS-20261231-194625.txt: OK
+STNetListen-FINAL-VERIFICATION.json: OK
+STNetListen-FINAL-VERIFICATION.md: OK
+STNetListen-SHA256SUMS-20261231-194954-v2.txt: OK
+STNetListen-SHA256SUMS-20261231-195159-v3.txt: OK
+STNetListen-all-refs-20261231-194625.bundle: OK
+STNetListen-all-refs-20261231-194954.bundle: OK
+STNetListen-all-refs-20261231-195159.bundle: OK
+STNetListen-all-refs-20261231-195259.bundle: OK
+STNetListen-attachment-fetch-report.json: OK
+STNetListen-attachment-report.md: OK
+STNetListen-commit-history.json: OK
+STNetListen-external-url-fetch.json: OK
+STNetListen-mirror-metadata-20261231-194625.tar.gz: OK
+STNetListen-mirror-metadata-20261231-194954.tar.gz: OK
+STNetListen-mirror-metadata-20261231-195159.tar.gz: OK
+STNetListen-mirror-metadata-20261231-195259.tar.gz: OK
+STNetListen-screenshot.PNG: OK
+STNetListen-source-c137185.tar.gz: OK
+STNetListen-tracked-files-manifest.json: OK
+UPLOAD-CHECK-20261231-194954-v2.txt: OK
+UPLOAD-CHECK-20261231-195159-v3.txt: OK
+UPLOAD-CHECK.txt: OK
+archive-SHA256SUMS.txt: OK
+
+{
+  "uploaded_files": 25,
+  "remote_assets": 27,
+  "sha_check": 0,
+  "bundle_exit": 0,
+  "final_head": "5cf0097101849460cb265741b08f788231aab071",
+  "check_file": "UPLOAD-CHECK-20261231-195508-final.txt"
+}

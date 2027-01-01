@@ -1,0 +1,9 @@
+{
+  "overall_ok": false,
+  "first_assets": 18,
+  "uploaded_total": 22,
+  "final_head": "52e56d9e7d82f8fdeb0bcb3d9955fd7cc44a993c",
+  "sha_check_exit": 0,
+  "bundle2": "STNetListen-all-refs-20261231-195159.bundle",
+  "release": "https://github.com/Xihuan520/STNetListen/releases/tag/mirror-nightly-20261231"
+}
